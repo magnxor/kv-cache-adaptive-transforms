@@ -1,0 +1,6 @@
+operation,vectors,head_dim,time_ms,ns_per_vector,ratio_vs_quant
+quant_only_2bit_affine,4096,128,0.5123,125.1,1.0
+dense_adaptive_transform,4096,128,0.2693,65.7,0.526
+dense_adaptive_inverse,4096,128,0.2775,67.7,0.542
+dense_rht,4096,128,0.1955,47.7,0.382
+offline_build_all_transforms,448,128,644.42,,

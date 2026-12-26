@@ -1,0 +1,5 @@
+transforms,side,n,cond_min,cond_median,cond_max
+adaptive_technical,K,224,6.717,23.038,92.677
+adaptive_technical,V,224,2.045,3.991,6.462
+adaptive_narrative,K,224,6.764,23.386,95.255
+adaptive_narrative,V,224,2.604,4.189,6.99
